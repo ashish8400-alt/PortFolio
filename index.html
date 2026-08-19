@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="tabbar-wrap">
+  <div class="tabbar" id="tabbar">
+    <div class="win-dots"><span></span><span></span><span></span></div>
+    <div class="tab active" data-target="home"><span class="dot"></span>home.js</div>
+    <div class="tab" data-target="about"><span class="dot"></span>about.js</div>
+    <div class="tab" data-target="skills"><span class="dot"></span>skills.json</div>
+    <div class="tab" data-target="projects"><span class="dot"></span>projects/</div>
+    <div class="tab" data-target="education"><span class="dot"></span>education.md</div>
+    <div class="tab" data-target="contact"><span class="dot"></span>contact.sh</div>
+  </div>
+</div>
+
+<!-- ============ HOME ============ -->
+<section id="home">
+  <div class="hero-grid">
+    <div class="hero">
+      <div class="avatar-glow">
+        <div class="avatar-frame">
+          <div class="editor-bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="fname">photo.jpg</span>
+          </div>
+          <div class="avatar-body">
+            <img src="Photo.jpeg" alt="Your Name" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="avatar-fallback" style="display:none;">YN</div>
+          </div>
+        </div>
+      </div>
+      <div class="avatar-caption"><span class="pulse"></span>that's me — probably debugging something</div>
+      <div class="hero-eyebrow"><span class="pulse"></span>OPEN TO OPPORTUNITIES</div>
+      <h1>Hi, I'm <span>Ashish Tiwari</span></h1>
+      <div class="role">CSE Student | Java &amp; DSA | Full Stack Developer</div>
+      <p class="intro">I'm a Computer Science student who enjoys breaking problems down into clean code — solving DSA problems for the logic, and building full-stack apps to see that logic come alive in something people can actually use.</p>
+      <div class="btn-row">
+        <a href="#" class="btn btn-primary" download>⭣ Download Resume</a>
+        <a href="#projects" class="btn btn-ghost">View Projects</a>
+        <div class="icon-row">
+          <a class="icon-btn" href="https://github.com/ashish8400-alt" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.17v3.22c0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.27-5.23-11.5-11.5-11.5Z"/></svg>
+          </a>
+          <a class="icon-btn" href="https://www.linkedin.com/in/ashish-tiwari-48845932a/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="editor">
+      <div class="editor-bar">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="fname">developer.js</span>
+      </div>
+      <div class="editor-body">
+        <div class="line"><span class="ln">1</span><span><span class="code-key">const</span> <span class="code-var">developer</span> = {</span></div>
+        <div class="line"><span class="ln">2</span><span>&nbsp;&nbsp;<span class="code-prop">name</span>: <span class="code-str">"Ashish Tiwari"</span>,</span></div>
+        <div class="line"><span class="ln">3</span><span>&nbsp;&nbsp;<span class="code-prop">role</span>: <span class="code-str">"CSE Student"</span>,</span></div>
+        <div class="line"><span class="ln">4</span><span>&nbsp;&nbsp;<span class="code-prop">stack</span>: [<span class="code-str">"Java"</span>, <span class="code-str">"React"</span>, <span class="code-str">"Node"</span>],</span></div>
+        <div class="line"><span class="ln">5</span><span>&nbsp;&nbsp;<span class="code-prop">focus</span>: <span class="code-str">"DSA + Full Stack"</span>,</span></div>
+        <div class="line"><span class="ln">6</span><span>&nbsp;&nbsp;<span class="code-com">// currently solving problems</span></span></div>
+        <div class="line"><span class="ln">7</span><span>&nbsp;&nbsp;<span class="code-prop">status</span>: <span class="code-str">"available"</span></span></div>
+        <div class="line"><span class="ln">8</span><span>};<span class="cursor"></span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="file-head"><span class="idx">02</span> about.js</div>
+  <div class="about-grid">
+    <div>
+      <h2 style="font-size:30px;margin-bottom:18px;">About Me</h2>
+      <p>I'm a <strong>Computer Science Engineering student</strong> who likes building things end to end — from figuring out the right data structure for a problem, to shipping a working app someone can click through.</p>
+      <p>Most of my time goes into two things: sharpening my <strong>DSA</strong> and <strong>Java</strong> fundamentals, and building full-stack projects that force me to actually apply what I've learned. I like that the two feed each other — cleaner logic makes for cleaner code.</p>
+      <div class="goal-card">
+        <span class="k">🎯 career goal</span>
+        To grow into a strong Full Stack Developer with a solid problem-solving foundation, and eventually work on products that are used by real people at scale.
+      </div>
+    </div>
+    <div>
+      <div class="tag-label">// currently learning / working with</div>
+      <div class="tags">
+        <span class="tag">React</span>
+        <span class="tag">Node.js</span>
+        <span class="tag">Express</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">Prisma</span>
+        <span class="tag">Drizzle ORM</span>
+        <span class="tag">Advanced DSA</span>
+        <span class="tag">System Design Basics</span>
+      </div>
+      <div class="tag-label">// core</div>
+      <div class="tags">
+        <span class="tag">Java</span>
+        <span class="tag">Data Structures</span>
+        <span class="tag">Algorithms</span>
+        <span class="tag">Git &amp; GitHub</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills">
+  <div class="file-head"><span class="idx">03</span> skills.json</div>
+  <h2 style="font-size:30px;margin-bottom:22px;">Skills</h2>
+
+  <div class="editor skills-frame">
+    <div class="editor-bar">
+      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      <span class="fname">skills.json</span>
+    </div>
+    <div class="editor-body">
+      <div class="skills-grid">
+
+        <div class="skill-block" style="--accent:var(--blue)">
+          <div class="skill-block-head">
+            <span class="sb-icon">💻</span>
+            <span class="gkey">"languages"</span><span class="brace">:</span>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip"><span class="sq"></span>Java</div>
+            <div class="skill-chip"><span class="sq"></span>JavaScript</div>
+          </div>
+        </div>
+
+        <div class="skill-block" style="--accent:var(--amber)">
+          <div class="skill-block-head">
+            <span class="sb-icon">🧠</span>
+            <span class="gkey">"problem_solving"</span><span class="brace">:</span>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip"><span class="sq"></span>Data Structures &amp; Algorithms</div>
+          </div>
+        </div>
+
+        <div class="skill-block" style="--accent:var(--mint)">
+          <div class="skill-block-head">
+            <span class="sb-icon">🎨</span>
+            <span class="gkey">"frontend"</span><span class="brace">:</span>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip"><span class="sq"></span>React</div>
+          </div>
+        </div>
+
+        <div class="skill-block" style="--accent:var(--blue)">
+          <div class="skill-block-head">
+            <span class="sb-icon">⚙️</span>
+            <span class="gkey">"backend"</span><span class="brace">:</span>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip"><span class="sq"></span>Node.js</div>
+            <div class="skill-chip"><span class="sq"></span>Express</div>
+          </div>
+        </div>
+
+        <div class="skill-block" style="--accent:var(--amber)">
+          <div class="skill-block-head">
+            <span class="sb-icon">🗄️</span>
+            <span class="gkey">"database"</span><span class="brace">:</span>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip"><span class="sq"></span>PostgreSQL</div>
+            <div class="skill-chip"><span class="sq"></span>MongoDB</div>
+            <div class="skill-chip"><span class="sq"></span>Mongoose</div>
+            <div class="skill-chip"><span class="sq"></span>Prisma</div>
+            <div class="skill-chip"><span class="sq"></span>Drizzle</div>
+          </div>
+        </div>
+
+        <div class="skill-block" style="--accent:var(--mint)">
+          <div class="skill-block-head">
+            <span class="sb-icon">🔧</span>
+            <span class="gkey">"tools"</span><span class="brace">:</span>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip"><span class="sq"></span>Git</div>
+            <div class="skill-chip"><span class="sq"></span>GitHub</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects">
+  <div class="file-head"><span class="idx">04</span> projects/</div>
+  <h2 style="font-size:30px;margin-bottom:22px;">Projects</h2>
+  <div class="proj-grid">
+
+    <div class="proj-card">
+      <span class="team-badge">👥 Team Project</span>
+      <div class="proj-top">
+        <span class="proj-name">StressShield</span>
+        <span class="proj-ext">.ui</span>
+      </div>
+      <p class="proj-desc">A wellness-focused frontend built with a team to help users track stress levels and build healthier daily habits — my part was the UI, layout, and interactions.</p>
+      <div class="proj-tags"><span>React</span><span>JavaScript</span><span>CSS</span><span>Node.js</span><span>Express</span><span>PostgreSQl</span><span>Prisma</span></div>
+      <div class="proj-links">
+        <a href="https://github.com/Ansiuuu-tech/StressShield.git">↗ GitHub</a>
+        <a href="#">↗ Live Demo</a>
+      </div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-top">
+        <span class="proj-name">Edemy</span>
+        <span class="proj-ext">.ui</span>
+      </div>
+      <p class="proj-desc">Frontend for an online learning platform — course listing, browsing, and a clean player-style layout for a smooth learning experience.</p>
+      <div class="proj-tags"><span>React</span><span>Tailwind CSS</span><span>Clerk</span></div>
+      <div class="proj-links">
+        <a href="https://github.com/ashish8400-alt/LMS.git">↗ GitHub</a>
+        <a href="https://lms-seven-steel.vercel.app/">↗ Live Demo</a>
+      </div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-top">
+        <span class="proj-name">Netflix Clone</span>
+        <span class="proj-ext">.ui</span>
+      </div>
+      <p class="proj-desc">A pixel-close clone of the Netflix landing and browsing experience, focused on replicating its layout, hover interactions, and responsiveness.</p>
+      <div class="proj-tags"><span>Html</span><span>CSS</span></div>
+      <div class="proj-links">
+        <a href="">↗ GitHub</a>
+        <a href="#">↗ Live Demo</a>
+      </div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-top">
+        <span class="proj-name">Currency Converter</span>
+        <span class="proj-ext">.tool</span>
+      </div>
+      <p class="proj-desc">A real-time currency converter that fetches live exchange rates via API and converts between currencies instantly.</p>
+      <div class="proj-tags"><span>JavaScript</span><span>REST API</span></div>
+      <div class="proj-links">
+        <a href="#">↗ GitHub</a>
+        <a href="#">↗ Live Demo</a>
+      </div>
+    </div>
+
+    
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education">
+  <div class="file-head"><span class="idx">05</span> education.md</div>
+
+  <h2 style="font-size:30px;margin-bottom:22px;">Education</h2>
+
+  <div class="edu-card">
+
+    <div class="edu-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2">
+        <path d="M22 10 12 5 2 10l10 5 10-5Z"/>
+        <path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/>
+      </svg>
+    </div>
+
+    <div>
+      <div class="edu-degree">
+        B.Tech in Computer Science &amp; Engineering
+      </div>
+
+      <div class="edu-school">
+        Ajay Kumar Garg Engineering College (AKGEC)
+      </div>
+
+      <div class="edu-school">
+        Affiliated to Dr. A.P.J. Abdul Kalam Technical University (AKTU)
+      </div>
+
+      <div class="edu-meta">
+        2022 — 2028 &nbsp;·&nbsp; Ghaziabad, Uttar Pradesh, India
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="file-head"><span class="idx">06</span> contact.sh</div>
+  <h2 style="font-size:30px;margin-bottom:22px;">Let's Connect</h2>
+  <div class="terminal">
+    <div class="editor-bar">
+      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      <span class="fname">contact.sh</span>
+    </div>
+    <div class="terminal-body">
+      <div><span class="prompt">➜</span> <span class="cmd">echo "Open to opportunities, collabs and a good conversation about code."</span></div>
+      <div class="contact-rows">
+
+        <a class="contact-row" href="mailto:ashishtiwari1314q@gmail.com">
+          <div class="icon-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4V4Z"/><path d="m4 6 8 7 8-7"/></svg>
+          </div>
+          <div class="info"><div class="label">Email</div><div class="val">ashishtiwari1314q@gmail.com</div></div>
+        </a>
+
+        <a class="contact-row" href="https://www.linkedin.com/in/ashish-tiwari-48845932a/" target="_blank" rel="noopener">
+          <div class="icon-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+          </div>
+          <div class="info"><div class="label">LinkedIn</div><div class="val">Linkedin Profile</div></div>
+        </a>
+
+        <a class="contact-row" href="https://github.com/ashish8400-alt" target="_blank" rel="noopener">
+          <div class="icon-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.17v3.22c0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.27-5.23-11.5-11.5-11.5Z"/></svg>
+          </div>
+          <div class="info"><div class="label">GitHub</div><div class="val">GitHub Profile</div></div>
+        </a>
+
+         <a class="contact-row" href="https://leetcode.com/u/ashish8400/" target="_blank" rel="noopener">
+          <div class="icon-btn">
+           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13.8514 3L4.62921 12C3.79026 12.8187 3.79026 14.1462 4.62921 14.9649L10.1841 20.386C11.0231 21.2047 12.3833 21.2047 13.2222 20.386L15.9997 17.6754"></path>
+    <path d="M6.33203 10.3377L10.1836 6.57889C11.0226 5.76016 12.3828 5.76016 13.2217 6.57889L15.9992 9.28943"></path>
+    <path d="M11 13H20"></path>
+</svg>
+          </div>
+          <div class="info"><div class="label">Leetcode</div><div class="val">Leetcode Profile</div></div>
+        </a>
+
+
+        
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+    Built with <span class="amber">&lt;/&gt;</span> by Ashish Tiwari — © 2026
+</footer>
+
+<script>
+  const tabs = document.querySelectorAll('.tab');
+  const sections = document.querySelectorAll('section');
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.getElementById(tab.dataset.target).scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        tabs.forEach(t => t.classList.remove('active'));
+        const active = document.querySelector(`.tab[data-target="${entry.target.id}"]`);
+        if(active) active.classList.add('active');
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+
+  sections.forEach(sec => observer.observe(sec));
+
+  // fade-in on scroll
+  const revealTargets = document.querySelectorAll('.proj-card, .goal-card, .edu-card, .skills-frame, .terminal');
+  revealTargets.forEach(el => {
+    el.style.opacity = 0;
+    el.style.transform = 'translateY(16px)';
+    el.style.transition = 'opacity .6s ease, transform .6s ease';
+  });
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.style.opacity = 1;
+        entry.target.style.transform = 'translateY(0)';
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.1});
+  revealTargets.forEach(el => revealObserver.observe(el));
+</script>
+
+</body>
+</html>
